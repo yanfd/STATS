@@ -1,0 +1,186 @@
+{
+  "id": "2026-11",
+  "label": "2026-11",
+  "period": {
+    "start": "2026-11-20",
+    "end": "2026-12-15",
+    "days": 26
+  },
+  "currency": "CNY",
+  "income": {
+    "salary": 5907.67,
+    "housing_fund_withdrawal": 600.0,
+    "reimbursement": 1160.56,
+    "note": "工资为10月到手；报销不冲减消费；公积金提取不计入月薪"
+  },
+  "totals": {
+    "account_outflow": 4065.79,
+    "personal_burden_after_helens_aa": 3973.79,
+    "deposit_view_approx": 3639.76,
+    "helens_aa": 92.0,
+    "ticket_12306": 331.0,
+    "wechat_friend_inflows": 248.0
+  },
+  "context": {
+    "housing": "上海包住宿，无房租",
+    "education": "双非二本",
+    "travel_note": "本期有出差，不能完全代表平常月",
+    "baseline_food_per_day": 35,
+    "baseline_food_month_approx": 1000
+  },
+  "categories": [
+    {
+      "name": "餐饮外卖",
+      "count": 54,
+      "amount": 1710.06
+    },
+    {
+      "name": "交通出行",
+      "count": 20,
+      "amount": 377.62
+    },
+    {
+      "name": "酒吧娱乐",
+      "count": 8,
+      "amount": 360.02
+    },
+    {
+      "name": "零食便利烟酒",
+      "count": 39,
+      "amount": 333.91
+    },
+    {
+      "name": "数字订阅与云服务",
+      "count": 7,
+      "amount": 289.56
+    },
+    {
+      "name": "娱乐休闲",
+      "count": 1,
+      "amount": 198.0
+    },
+    {
+      "name": "服饰",
+      "count": 3,
+      "amount": 195.6
+    },
+    {
+      "name": "健身休闲",
+      "count": 3,
+      "amount": 121.5
+    },
+    {
+      "name": "超市生鲜",
+      "count": 3,
+      "amount": 89.82
+    },
+    {
+      "name": "购物",
+      "count": 1,
+      "amount": 86.9
+    },
+    {
+      "name": "未确认",
+      "count": 7,
+      "amount": 81.5
+    },
+    {
+      "name": "咖啡饮品",
+      "count": 6,
+      "amount": 80.3
+    },
+    {
+      "name": "转账与群收款",
+      "count": 4,
+      "amount": 71.0
+    },
+    {
+      "name": "通讯水电",
+      "count": 2,
+      "amount": 70.0
+    }
+  ],
+  "dining_split": [
+    {
+      "type": "烤肉烧烤火锅",
+      "count": 6,
+      "amount": 371.9,
+      "share": 0.217
+    },
+    {
+      "type": "偏小吃摊、小店",
+      "count": 14,
+      "amount": 139.0,
+      "share": 0.081
+    },
+    {
+      "type": "水煮",
+      "count": 6,
+      "amount": 100.0,
+      "share": 0.058
+    },
+    {
+      "type": "美团饿了么未显店名",
+      "count": 18,
+      "amount": 649.67,
+      "share": 0.38
+    },
+    {
+      "type": "有名看不出类型",
+      "count": 5,
+      "amount": 373.4,
+      "share": 0.218
+    },
+    {
+      "type": "其余可辨品类",
+      "count": 5,
+      "amount": 76.09,
+      "share": 0.044
+    }
+  ],
+  "unnecessary_named": [
+    {
+      "name": "盒马",
+      "amount": 49.41
+    },
+    {
+      "name": "阿里云",
+      "amount": 39.5
+    },
+    {
+      "name": "多福纪",
+      "amount": 146.0
+    },
+    {
+      "name": "11-24京东便利店",
+      "amount": 30.08
+    },
+    {
+      "name": "11-29万寿宫+美团",
+      "amount": 158.0
+    },
+    {
+      "name": "11-29卡升级",
+      "amount": 18.8
+    }
+  ],
+  "unnecessary_total": 441.79,
+  "extra_beyond_baseline_food": 465.06,
+  "redundant_approx": 906.85,
+  "keep": [
+    {
+      "name": "优衣库秋裤",
+      "amount": 117.7
+    },
+    {
+      "name": "Grok会员",
+      "amount": 105.06
+    }
+  ],
+  "notes": [
+    "北京三快=美团，拉扎斯=饿了么/淘宝闪购，流水不显示店名",
+    "154.50写新建中心店，品牌未确认",
+    "海伦司账面278.32，扣AA92后个人约186.32",
+    "MiniMax已停"
+  ]
+}

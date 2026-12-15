@@ -35,6 +35,9 @@ test("only sensitive log routes and data endpoints are protected", () => {
     "/api/hughes/messages",
     "/api/comments/all",
     "/messages.json",
+    "/spending",
+    "/spending/2026-11",
+    "/api/spending",
   ]) {
     assert.equal(isProtectedLogseqPath(path), true, path);
   }
@@ -52,6 +55,7 @@ test("legacy logs hostname maps to logseq without changing other hosts", () => {
 
 test("login return path cannot redirect off-site", () => {
   assert.equal(safeReturnPath("/logseq?month=2026-07"), "/logseq?month=2026-07");
+  assert.equal(safeReturnPath("/spending?month=2026-11"), "/spending?month=2026-11");
   assert.equal(safeReturnPath("https://evil.example"), "/logseq");
   assert.equal(safeReturnPath("//evil.example"), "/logseq");
   assert.equal(safeReturnPath("/home"), "/logseq");

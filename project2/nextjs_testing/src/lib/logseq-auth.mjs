@@ -80,7 +80,11 @@ export function isProtectedLogseqPath(pathname) {
     pathname === "/api/hughes" ||
     pathname.startsWith("/api/hughes/") ||
     pathname === "/api/comments" ||
-    pathname.startsWith("/api/comments/")
+    pathname.startsWith("/api/comments/") ||
+    pathname === "/spending" ||
+    pathname.startsWith("/spending/") ||
+    pathname === "/api/spending" ||
+    pathname.startsWith("/api/spending/")
   );
 }
 
