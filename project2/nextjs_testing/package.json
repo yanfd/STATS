@@ -8,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test:auth": "node --test src/lib/logseq-auth.test.mjs"
+    "test:auth": "node --test src/lib/logseq-auth.test.mjs src/lib/spending.test.mjs"
   },
   "dependencies": {
     "@heroicons/react": "^2.2.0",
